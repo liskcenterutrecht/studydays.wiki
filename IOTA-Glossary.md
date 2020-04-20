@@ -52,7 +52,7 @@ Unconfirmed transactions, i.e. transactions to which no further transactions ref
 **Tip Selection**
 In order to feed a new transaction into the tangle, two previous transactions must be selected for confirmation. This process is standardly performed by the Random Walk.
 
-**Ternary System: **
+**Ternary System**
 IOTA is not based on the binary system but on the ternary system, which describes a numerological system based on the number 3 (see also Trit and Tryte). The system is nevertheless compatible with binary systems since ternary values can easily be converted to binary and vice versa.
 
 **Trit**
