@@ -1,7 +1,7 @@
 Links & Programma Marc:
 
 - programma
-  - Mobilefish intro 1: https://www.youtube.com/watch?v=MsaPA3U4ung&list=PLmL13yqb6OxdIf6CQMHf7hUcDZBbxHyza
+  - Mobilefish intro 1: https://www.youtube.com/playlist?list=PLmL13yqb6OxdIf6CQMHf7hUcDZBbxHyza
 - hoe werkt IOTA
   - op functioneel niveau/ op technisch niveau
   - uitleg in 5 minuten:
